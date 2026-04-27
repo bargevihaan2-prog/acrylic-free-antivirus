@@ -1,27 +1,25 @@
-.
+🛡️ Titanium Engine Launch Note
+Hey everyone! I’m excited to finally release the Titanium Intelligence Engine v1.0! 🚀
 
-🛡️ Titanium Intelligence Engine v1.0
-A powerful, lightweight security logic engine built for speed.
+This is a standalone, lightweight security logic tool I’ve been building. It’s designed to be fast, functional, and completely free.
 
-Titanium is a standalone Windows application designed to bring efficiency and intelligence to threat logic. Developed as a high-performance alternative to bulky tools, Titanium focuses on a minimalist footprint without sacrificing power.
+⚠️ Important Note for Windows Users:
+Since I am an independent developer, Windows SmartScreen might show a "Windows protected your PC" blue box when you run the installer. Don't worry—this is normal for new software!
 
-✨ Key Features
-Zero Dependencies: No need for Python, Java, or extra libraries. Just run the installer and go.
+To install:
 
-Optimized Performance: Built with a streamlined Chromium-based logic foundation for rapid execution.
+Click "More info".
 
-Minimalist Interface: A clean, "Ghost Bar" inspired UI that stays out of your way until you need it.
+Click "Run anyway".
 
-Lightweight Build: The entire engine is packed into a compact ~10MB executable.
+Why you can trust this:
 
-📥 Installation
-Go to the [Releases] tab on the right side of this page.
+Open Source: You can see every line of my code on GitHub.
 
-Download Titanium_Engine_Setup.exe.
+No Junk: No tracking, no bloat, just pure logic.
 
-Run the installer. (If Windows SmartScreen appears, click "More Info" → "Run Anyway").
+VirusTotal: I’ve scanned this against 70+ antiviruses to ensure it’s 100% clean.
 
-Launch Titanium from your Desktop shortcut!
+Thank you for supporting my journey as a developer. I can't wait to hear what you think of the Engine!
 
-🛠️ Developer's Note
-"Titanium was built with a 'Utility-First' mindset. I created this to prove that
+— Vihaan Barge, Lead Developer
